@@ -1,3 +1,10 @@
+<<<<<<< HEAD
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(const Placeholder());
+}
+=======
 // =============================
 // CS 442 – MP2: Profile Page
 // Single‑screen Flutter app that shows a static profile using a clean
@@ -381,3 +388,4 @@ class _ProjectTile extends StatelessWidget {
   }
 }
 
+>>>>>>> 661a2ca (Initial commit for MP2 Flutter profile page)

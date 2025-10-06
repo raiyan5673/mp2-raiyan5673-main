@@ -16,4 +16,8 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
+<<<<<<< HEAD
     - assets/images/
+=======
+    - assets/images/
+>>>>>>> 661a2ca (Initial commit for MP2 Flutter profile page)
